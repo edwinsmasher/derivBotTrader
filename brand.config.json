@@ -1,11 +1,11 @@
 {
     "brand_name": "Deriv",
-    "brand_domain": "deriv.com",
+    "brand_domain": "https://trade.dm-pay.africa/",
     "brand_hostname": {
         "staging": "staging-home.deriv.com/dashboard",
         "production": "home.deriv.com/dashboard"
     },
-    "domain_name": "Deriv.com",
+    "domain_name": "https://trade.dm-pay.africa/",
     "colors": {
         "primary": "#ff444f",
         "secondary": "#85acb0",
